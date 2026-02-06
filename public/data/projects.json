@@ -1,0 +1,803 @@
+[
+  {
+    "id": 1,
+    "projectName": "Puga Hot Spring",
+    "latitude": 33.218,
+    "longitude": 78.364,
+    "status": "Active",
+    "lastUpdated": "2025-11-20"
+  },
+  {
+    "id": 2,
+    "projectName": "Manuguru Thermal Area",
+    "latitude": 17.962,
+    "longitude": 80.741,
+    "status": "Active",
+    "lastUpdated": "2026-01-15"
+  },
+  {
+    "id": 3,
+    "projectName": "Tattapani Hot Springs",
+    "latitude": 23.689,
+    "longitude": 83.072,
+    "status": "Active",
+    "lastUpdated": "2026-02-01"
+  },
+  {
+    "id": 4,
+    "projectName": "Panamik Nubra Valley",
+    "latitude": 34.787,
+    "longitude": 77.534,
+    "status": "Inactive",
+    "lastUpdated": "2024-11-12"
+  },
+  {
+    "id": 5,
+    "projectName": "Bakreshwar Agnikund",
+    "latitude": 23.882,
+    "longitude": 87.371,
+    "status": "Inactive",
+    "lastUpdated": "2023-11-30"
+  },
+  {
+    "id": 6,
+    "projectName": "Attri Hot Spring",
+    "latitude": 20.15,
+    "longitude": 85.5,
+    "status": "Inactive",
+    "lastUpdated": "2024-04-10"
+  },
+  {
+    "id": 7,
+    "projectName": "Tapoban Joshimath",
+    "latitude": 30.491,
+    "longitude": 79.543,
+    "status": "Inactive",
+    "lastUpdated": "2024-03-12"
+  },
+  {
+    "id": 8,
+    "projectName": "Tuwa Panchmahal",
+    "latitude": 22.81,
+    "longitude": 73.481,
+    "status": "Inactive",
+    "lastUpdated": "2024-01-20"
+  },
+  {
+    "id": 9,
+    "projectName": "Sohna Sulfur Spring",
+    "latitude": 28.244,
+    "longitude": 77.066,
+    "status": "Inactive",
+    "lastUpdated": "2023-12-19"
+  },
+  {
+    "id": 10,
+    "projectName": "Vajreshwari Ganeshpuri",
+    "latitude": 19.482,
+    "longitude": 73.024,
+    "status": "Inactive",
+    "lastUpdated": "2023-09-15"
+  },
+  {
+    "id": 11,
+    "projectName": "Chhumathang Ladakh",
+    "latitude": 33.361,
+    "longitude": 78.342,
+    "status": "Inactive",
+    "lastUpdated": "2024-05-18"
+  },
+  {
+    "id": 12,
+    "projectName": "Taptapani Odisha",
+    "latitude": 19.483,
+    "longitude": 84.383,
+    "status": "Inactive",
+    "lastUpdated": "2024-01-05"
+  },
+  {
+    "id": 13,
+    "projectName": "Deulajhari Angul",
+    "latitude": 20.933,
+    "longitude": 84.733,
+    "status": "Inactive",
+    "lastUpdated": "2024-02-28"
+  },
+  {
+    "id": 14,
+    "projectName": "Anhoni Samoni",
+    "latitude": 22.617,
+    "longitude": 78.35,
+    "status": "Inactive",
+    "lastUpdated": "2024-03-30"
+  },
+  {
+    "id": 15,
+    "projectName": "Surajkund Jharkhand",
+    "latitude": 24.152,
+    "longitude": 85.641,
+    "status": "Inactive",
+    "lastUpdated": "2023-06-22"
+  },
+
+  {
+    "id": 16,
+    "projectName": "Manpada Solar Park 3",
+    "latitude": 19.218946126828186,
+    "longitude": 72.97731487881528,
+    "status": "Active",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 17,
+    "projectName": "Hoover Dam Park 4",
+    "latitude": 36.4054,
+    "longitude": -114.9032,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-18"
+  },
+  {
+    "id": 18,
+    "projectName": "Vasundharaa Hydro Park",
+    "latitude": 18.579027574621893,
+    "longitude": 73.77523470556788,
+    "status": "Active",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 19,
+    "projectName": "Kurnool Wind Station 17",
+    "latitude": 16.0526,
+    "longitude": 78.1079,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-10"
+  },
+  {
+    "id": 20,
+    "projectName": "Shepherds Flat Station 20",
+    "latitude": 45.7454,
+    "longitude": -120.5667,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 21,
+    "projectName": "Pavagada Solar Plant 21",
+    "latitude": 14.6151,
+    "longitude": 77.0024,
+    "status": "Active",
+    "lastUpdated": "2025-01-20"
+  },
+  {
+    "id": 22,
+    "projectName": "Alta Wind Project 22",
+    "latitude": 35.1578,
+    "longitude": -118.7931,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 23,
+    "projectName": "Sardar Sarovar Plant 23",
+    "latitude": 21.5566,
+    "longitude": 73.9466,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-15"
+  },
+  {
+    "id": 24,
+    "projectName": "Roscoe Wind Station 24",
+    "latitude": 32.8367,
+    "longitude": -100.9158,
+    "status": "Active",
+    "lastUpdated": "2025-01-28"
+  },
+  {
+    "id": 25,
+    "projectName": "Charanka Solar Station 25",
+    "latitude": 23.4835,
+    "longitude": 70.7441,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-23"
+  },
+  {
+    "id": 26,
+    "projectName": "Ivanpah Solar Project 26",
+    "latitude": 35.3074,
+    "longitude": -115.1358,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-26"
+  },
+  {
+    "id": 27,
+    "projectName": "Charanka Solar Plant 27",
+    "latitude": 23.5049,
+    "longitude": 70.7038,
+    "status": "Active",
+    "lastUpdated": "2025-01-12"
+  },
+  {
+    "id": 28,
+    "projectName": "Block Island Station 28",
+    "latitude": 40.6483,
+    "longitude": -71.4645,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 29,
+    "projectName": "Bhadla Solar Station 29",
+    "latitude": 27.6103,
+    "longitude": 71.5707,
+    "status": "Active",
+    "lastUpdated": "2025-01-16"
+  },
+  {
+    "id": 30,
+    "projectName": "Alta Wind Plant 30",
+    "latitude": 35.4821,
+    "longitude": -117.9175,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 31,
+    "projectName": "Sardar Sarovar Park 31",
+    "latitude": 21.9991,
+    "longitude": 73.8964,
+    "status": "Active",
+    "lastUpdated": "2025-01-16"
+  },
+  {
+    "id": 32,
+    "projectName": "Hoover Dam Park 32",
+    "latitude": 36.3174,
+    "longitude": -114.8504,
+    "status": "Active",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 33,
+    "projectName": "Sardar Sarovar Plant 33",
+    "latitude": 21.3875,
+    "longitude": 73.6287,
+    "status": "Active",
+    "lastUpdated": "2025-01-22"
+  },
+  {
+    "id": 34,
+    "projectName": "Alta Wind Station 34",
+    "latitude": 35.2049,
+    "longitude": -118.5141,
+    "status": "Active",
+    "lastUpdated": "2025-01-26"
+  },
+  {
+    "id": 35,
+    "projectName": "Muppandal Wind Plant 35",
+    "latitude": 8.1369,
+    "longitude": 77.5688,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 36,
+    "projectName": "Topaz Solar Station 36",
+    "latitude": 35.3242,
+    "longitude": -119.7987,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-13"
+  },
+  {
+    "id": 37,
+    "projectName": "Muppandal Wind Project 37",
+    "latitude": 8.0891,
+    "longitude": 77.6842,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 38,
+    "projectName": "Geysers Geothermal Plant 38",
+    "latitude": 38.2955,
+    "longitude": -122.2641,
+    "status": "Active",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 39,
+    "projectName": "Koyna Hydro Project 39",
+    "latitude": 17.8842,
+    "longitude": 73.4982,
+    "status": "Active",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 40,
+    "projectName": "Alta Wind Plant 40",
+    "latitude": 34.7201,
+    "longitude": -118.0663,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-16"
+  },
+  {
+    "id": 41,
+    "projectName": "Sardar Sarovar Station 41",
+    "latitude": 21.7613,
+    "longitude": 73.6514,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-22"
+  },
+  {
+    "id": 42,
+    "projectName": "Geysers Geothermal Park 42",
+    "latitude": 38.629,
+    "longitude": -122.78,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-13"
+  },
+  {
+    "id": 43,
+    "projectName": "Bhadla Solar Station 43",
+    "latitude": 27.2956,
+    "longitude": 71.5698,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-14"
+  },
+  {
+    "id": 44,
+    "projectName": "Roscoe Wind Park 44",
+    "latitude": 32.7767,
+    "longitude": -100.1518,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-20"
+  },
+  {
+    "id": 45,
+    "projectName": "Kurnool Wind Station 45",
+    "latitude": 15.34,
+    "longitude": 77.9907,
+    "status": "Active",
+    "lastUpdated": "2025-01-11"
+  },
+  {
+    "id": 46,
+    "projectName": "Block Island Plant 46",
+    "latitude": 41.2005,
+    "longitude": -71.0485,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-10"
+  },
+  {
+    "id": 47,
+    "projectName": "Koyna Hydro Station 47",
+    "latitude": 17.5555,
+    "longitude": 73.9859,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-18"
+  },
+  {
+    "id": 48,
+    "projectName": "Copper Mountain Station 48",
+    "latitude": 35.6327,
+    "longitude": -115.3692,
+    "status": "Active",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 49,
+    "projectName": "Sardar Sarovar Plant 49",
+    "latitude": 21.4535,
+    "longitude": 73.5516,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 50,
+    "projectName": "Topaz Solar Plant 50",
+    "latitude": 35.4849,
+    "longitude": -119.9152,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 51,
+    "projectName": "Pavagada Solar Park 51",
+    "latitude": 14.3281,
+    "longitude": 77.5352,
+    "status": "Active",
+    "lastUpdated": "2025-01-10"
+  },
+  {
+    "id": 52,
+    "projectName": "Grand Coulee Station 52",
+    "latitude": 47.9463,
+    "longitude": -118.8006,
+    "status": "Active",
+    "lastUpdated": "2025-01-26"
+  },
+  {
+    "id": 53,
+    "projectName": "Kurnool Wind Plant 53",
+    "latitude": 15.1314,
+    "longitude": 78.2418,
+    "status": "Active",
+    "lastUpdated": "2025-01-23"
+  },
+  {
+    "id": 54,
+    "projectName": "Ivanpah Solar Plant 54",
+    "latitude": 35.9066,
+    "longitude": -115.2897,
+    "status": "Active",
+    "lastUpdated": "2025-01-20"
+  },
+  {
+    "id": 55,
+    "projectName": "Charanka Solar Project 55",
+    "latitude": 24.0439,
+    "longitude": 71.551,
+    "status": "Active",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 56,
+    "projectName": "Geysers Geothermal Project 56",
+    "latitude": 39.2496,
+    "longitude": -122.6256,
+    "status": "Active",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 57,
+    "projectName": "Koyna Hydro Park 57",
+    "latitude": 17.2662,
+    "longitude": 73.7774,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 58,
+    "projectName": "Hoover Dam Project 58",
+    "latitude": 35.7911,
+    "longitude": -114.5608,
+    "status": "Active",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 59,
+    "projectName": "Muppandal Wind Plant 59",
+    "latitude": 8.6716,
+    "longitude": 77.9897,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 60,
+    "projectName": "Hoover Dam Project 60",
+    "latitude": 35.7572,
+    "longitude": -114.3134,
+    "status": "Active",
+    "lastUpdated": "2025-01-25"
+  },
+  {
+    "id": 61,
+    "projectName": "Bhadla Solar Project 61",
+    "latitude": 27.468,
+    "longitude": 72.0583,
+    "status": "Active",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 62,
+    "projectName": "Topaz Solar Park 62",
+    "latitude": 35.0047,
+    "longitude": -120.2329,
+    "status": "Active",
+    "lastUpdated": "2025-01-14"
+  },
+  {
+    "id": 63,
+    "projectName": "Koyna Hydro Park 63",
+    "latitude": 17.8781,
+    "longitude": 73.2606,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 64,
+    "projectName": "Grand Coulee Plant 64",
+    "latitude": 47.5353,
+    "longitude": -118.7524,
+    "status": "Active",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 65,
+    "projectName": "Muppandal Wind Plant 65",
+    "latitude": 8.5448,
+    "longitude": 77.2567,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 66,
+    "projectName": "Ivanpah Solar Plant 66",
+    "latitude": 35.8938,
+    "longitude": -115.3856,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 67,
+    "projectName": "Kurnool Wind Project 67",
+    "latitude": 15.8091,
+    "longitude": 78.3406,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-26"
+  },
+  {
+    "id": 68,
+    "projectName": "Shepherds Flat Plant 68",
+    "latitude": 45.3625,
+    "longitude": -120.5978,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-11"
+  },
+  {
+    "id": 69,
+    "projectName": "Pavagada Solar Park 69",
+    "latitude": 14.4463,
+    "longitude": 77.1331,
+    "status": "Active",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 70,
+    "projectName": "Block Island Project 70",
+    "latitude": 41.2975,
+    "longitude": -71.7379,
+    "status": "Active",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 71,
+    "projectName": "Muppandal Wind Park 71",
+    "latitude": 7.7766,
+    "longitude": 77.7967,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-25"
+  },
+  {
+    "id": 72,
+    "projectName": "Copper Mountain Plant 72",
+    "latitude": 35.8548,
+    "longitude": -115.4713,
+    "status": "Active",
+    "lastUpdated": "2025-01-10"
+  },
+  {
+    "id": 73,
+    "projectName": "Kamuthi Solar Project 73",
+    "latitude": 9.2061,
+    "longitude": 77.9921,
+    "status": "Active",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 74,
+    "projectName": "Topaz Solar Project 74",
+    "latitude": 35.2454,
+    "longitude": -120.2804,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 75,
+    "projectName": "Bhadla Solar Project 75",
+    "latitude": 27.763,
+    "longitude": 72.093,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 76,
+    "projectName": "Ivanpah Solar Park 76",
+    "latitude": 35.0719,
+    "longitude": -115.1463,
+    "status": "Active",
+    "lastUpdated": "2025-01-20"
+  },
+  {
+    "id": 77,
+    "projectName": "Bhadla Solar Plant 77",
+    "latitude": 27.5361,
+    "longitude": 72.0553,
+    "status": "Active",
+    "lastUpdated": "2025-01-28"
+  },
+  {
+    "id": 78,
+    "projectName": "Topaz Solar Plant 78",
+    "latitude": 35.4542,
+    "longitude": -120.3124,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-15"
+  },
+  {
+    "id": 79,
+    "projectName": "Muppandal Wind Project 79",
+    "latitude": 8.5989,
+    "longitude": 77.99,
+    "status": "Active",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 80,
+    "projectName": "Copper Mountain Park 80",
+    "latitude": 35.4927,
+    "longitude": -114.5248,
+    "status": "Active",
+    "lastUpdated": "2025-01-13"
+  },
+  {
+    "id": 81,
+    "projectName": "Rewa Solar Station 81",
+    "latitude": 24.5983,
+    "longitude": 81.5688,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 82,
+    "projectName": "Block Island Project 82",
+    "latitude": 40.6949,
+    "longitude": -71.5211,
+    "status": "Active",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 83,
+    "projectName": "Sardar Sarovar Park 83",
+    "latitude": 21.3322,
+    "longitude": 73.8182,
+    "status": "Active",
+    "lastUpdated": "2025-01-26"
+  },
+  {
+    "id": 84,
+    "projectName": "Copper Mountain Plant 84",
+    "latitude": 35.6606,
+    "longitude": -114.7027,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-17"
+  },
+  {
+    "id": 85,
+    "projectName": "Sardar Sarovar Plant 85",
+    "latitude": 21.3825,
+    "longitude": 74.2425,
+    "status": "Active",
+    "lastUpdated": "2025-01-18"
+  },
+  {
+    "id": 86,
+    "projectName": "Alta Wind Park 86",
+    "latitude": 35.4006,
+    "longitude": -118.3955,
+    "status": "Active",
+    "lastUpdated": "2025-01-13"
+  },
+  {
+    "id": 87,
+    "projectName": "Koyna Hydro Project 87",
+    "latitude": 17.1978,
+    "longitude": 74.0126,
+    "status": "Active",
+    "lastUpdated": "2025-01-16"
+  },
+  {
+    "id": 88,
+    "projectName": "Hoover Dam Station 88",
+    "latitude": 36.2449,
+    "longitude": -114.4006,
+    "status": "Active",
+    "lastUpdated": "2025-01-14"
+  },
+  {
+    "id": 89,
+    "projectName": "Bhadla Solar Station 89",
+    "latitude": 27.1964,
+    "longitude": 71.7015,
+    "status": "Active",
+    "lastUpdated": "2025-01-21"
+  },
+  {
+    "id": 90,
+    "projectName": "Geysers Geothermal Station 90",
+    "latitude": 39.1915,
+    "longitude": -122.6454,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-27"
+  },
+  {
+    "id": 91,
+    "projectName": "Bhadla Solar Station 91",
+    "latitude": 27.8026,
+    "longitude": 72.1497,
+    "status": "Active",
+    "lastUpdated": "2025-01-14"
+  },
+  {
+    "id": 92,
+    "projectName": "Grand Coulee Park 92",
+    "latitude": 47.9573,
+    "longitude": -119.0353,
+    "status": "Active",
+    "lastUpdated": "2025-01-24"
+  },
+  {
+    "id": 93,
+    "projectName": "Kurnool Wind Project 93",
+    "latitude": 15.7386,
+    "longitude": 77.7199,
+    "status": "Active",
+    "lastUpdated": "2025-01-14"
+  },
+  {
+    "id": 94,
+    "projectName": "Geysers Geothermal Project 94",
+    "latitude": 39.1382,
+    "longitude": -122.5653,
+    "status": "Active",
+    "lastUpdated": "2025-01-23"
+  },
+  {
+    "id": 95,
+    "projectName": "Sardar Sarovar Plant 95",
+    "latitude": 21.8605,
+    "longitude": 73.4212,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-19"
+  },
+  {
+    "id": 96,
+    "projectName": "Ivanpah Solar Station 96",
+    "latitude": 35.3952,
+    "longitude": -115.2288,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-16"
+  },
+  {
+    "id": 97,
+    "projectName": "Pavagada Solar Plant 97",
+    "latitude": 14.239,
+    "longitude": 77.5998,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-20"
+  },
+  {
+    "id": 98,
+    "projectName": "Topaz Solar Park 98",
+    "latitude": 35.6048,
+    "longitude": -120.1348,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-12"
+  },
+  {
+    "id": 99,
+    "projectName": "Charanka Solar Project 99",
+    "latitude": 24.3163,
+    "longitude": 70.878,
+    "status": "Active",
+    "lastUpdated": "2025-01-15"
+  },
+  {
+    "id": 100,
+    "projectName": "Geysers Geothermal Plant 100",
+    "latitude": 39.0115,
+    "longitude": -123.2311,
+    "status": "Inactive",
+    "lastUpdated": "2025-01-26"
+  }
+]
